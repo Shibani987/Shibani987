@@ -1,7 +1,8 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:1a1033,50:6c3483,100:db4b9b&text=SHIBANI%20DEBNATH&fontColor=ffffff&fontSize=48&fontAlignY=45&desc=Welcome%20to%20my%20Digital%20World%20%20%E2%9C%A8&descAlignY=65&descSize=16&animation=twinkling" width="100%"/>
+<img src="https://raw.githubusercontent.com/Shibani987/Shibani987/main/asset/shibani-pixel-fox-banner.gif"
+     width="100%"
+     alt="Shibani Debnath Animated Pixel Fox Banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=650&lines=Konnichiwa!+%F0%9F%91%8B;Python+Backend+Developer+%F0%9F%90%8D;Full+Stack+Engineer+%F0%9F%92%BB;AI%2FML+Explorer+%F0%9F%A4%96;Turning+ideas+into+reality+%E2%9C%A8" />
 
@@ -10,9 +11,11 @@
 <a href="https://github.com/Shibani987">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://portfolio-vavx.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
+
 <a href="https://linkedin.com/in/shibani-debnath-84522834a">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
