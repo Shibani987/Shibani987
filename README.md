@@ -60,6 +60,7 @@ me = Developer()
 - 💻 Working with Django, React, Next.js and Python.
 - 🏆 1st Place — JISTech2K25.
 - 📄 Contributor to an IEEE-published research paper.
+- 📄 Published Research Paper — HybridNet-IDS: CNN, BiLSTM & Transformer-based Network Intrusion Detection.
 - 🚀 Named inventor on two published patent applications.
 
 ---
