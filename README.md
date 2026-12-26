@@ -1,7 +1,7 @@
-      <div align="center">
+    
 
 <!-- ═══════════ HERO BANNER ═══════════ -->
-
+<div align="center">
 <img src="./assets/shibani-pixel-fox-banner.gif" width="70%" alt="Shibani Debnath Animated Pixel Fox"/>
 
 <br/>
