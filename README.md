@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Shibani987/Shibani987/main/asset/shibani-pixel-fox-banner.gif"
+<img src="https://raw.githubusercontent.com/Shibani987/Shibani987/main/assets/shibani-pixel-fox-banner.gif"
      width="100%"
      alt="Shibani Debnath Animated Pixel Fox Banner"/>
 
