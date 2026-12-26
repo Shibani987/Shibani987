@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Shibani987/Shibani987/main/assets/shibani-pixel-fox-banner.gif"
-     width="100%"
+     width="60%"
      alt="Shibani Debnath Animated Pixel Fox Banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=650&lines=Konnichiwa!+%F0%9F%91%8B;Python+Backend+Developer+%F0%9F%90%8D;Full+Stack+Engineer+%F0%9F%92%BB;AI%2FML+Explorer+%F0%9F%A4%96;Turning+ideas+into+reality+%E2%9C%A8" />
