@@ -1,24 +1,26 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://raw.githubusercontent.com/Shibani987/Shibani987/main/assets/shibani-pixel-fox-banner.gif"
-     width="60%"
-     alt="Shibani Debnath Animated Pixel Fox Banner"/>
+<!-- ANIMATED PIXEL FOX BANNER -->
+<img src="https://raw.githubusercontent.com/Shibani987/Shibani987/main/assets/shibani-pixel-fox-banner.gif" width="75%" alt="Animated Pixel Fox"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=650&lines=Konnichiwa!+%F0%9F%91%8B;Python+Backend+Developer+%F0%9F%90%8D;Full+Stack+Engineer+%F0%9F%92%BB;AI%2FML+Explorer+%F0%9F%A4%96;Turning+ideas+into+reality+%E2%9C%A8" />
+<!-- TYPING ANIMATION -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=750&lines=Konnichiwa!+%F0%9F%91%8B;Python+Backend+Developer+%F0%9F%90%8D;Full+Stack+Engineer+%F0%9F%92%BB;AI%2FML+Research+Enthusiast+%F0%9F%A4%96;Deep+Learning+%7C+Cybersecurity+%7C+AI;Building+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG"/>
 
 <br/>
 
 <a href="https://github.com/Shibani987">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://portfolio-vavx.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-
 <a href="https://linkedin.com/in/shibani-debnath-84522834a">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Shibani987&label=PROFILE+VISITORS&color=ba55d3&style=for-the-badge" alt="Profile Visitors"/>
 
 <br/><br/>
 
@@ -36,18 +38,23 @@ class Developer:
         self.name = "Shibani Debnath"
         self.role = "Python Backend & Full-Stack Developer"
         self.education = "MCA Student"
-        self.languages = ["Python", "Java", "JavaScript", "C", "SQL"]
+        self.languages = [
+            "Python", "Java", "JavaScript", "C", "SQL"
+        ]
         self.interests = [
             "Backend Engineering",
             "Artificial Intelligence",
             "Machine Learning",
+            "Deep Learning",
+            "Cybersecurity",
             "Privacy-focused AI Agents"
         ]
 
     def current_focus(self):
         return [
             "Building scalable applications",
-            "Exploring AI/ML",
+            "Exploring AI/ML and LLMs",
+            "Researching Deep Learning",
             "Mastering Data Structures & Algorithms",
             "Creating meaningful technology"
         ]
@@ -56,10 +63,11 @@ me = Developer()
 ```
 
 - 🔭 Building scalable backend systems and full-stack applications.
-- 🌱 Exploring AI/ML, LLMs and intelligent agents.
-- 💻 Working with Django, React, Next.js and Python.
+- 🌱 Exploring Artificial Intelligence, Deep Learning and LLMs.
+- 🧠 Researching CNN, BiLSTM, Transformers and Explainable AI.
+- 💻 Working with Python, Django, React and Next.js.
 - 🏆 1st Place — JISTech2K25.
-- 📄 Contributor to an IEEE-published research paper.
+- 📄 Research co-author in published academic papers.
 - 🚀 Named inventor on two published patent applications.
 
 ---
@@ -68,102 +76,9 @@ me = Developer()
 
 <div align="center">
 
-### Languages
+### 💻 Programming Languages
+
 <img src="https://skillicons.dev/icons?i=python,java,js,c,html,css" />
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite" />
+### 🎨 Frontend Development
 
-### Backend & Database
-<img src="https://skillicons.dev/icons?i=django,flask,nodejs,express,postgres,mysql,mongodb,firebase" />
-
-### Tools & Cloud
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vercel,redis" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🛡️ Nirbhaya
-Women's safety platform featuring voice-triggered SOS alerts, emergency contacts and real-time location sharing.
-
-</td>
-<td width="50%">
-
-### ❤️ LifeLink
-Organ donation platform connecting donors, recipients and hospitals.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🤖 PRIVO
-Privacy-focused browser agent with DOM analysis, local UI detection and personal data redaction.
-
-</td>
-<td width="50%">
-
-### 🌱 Plant SaaS
-Multi-tenant e-commerce platform with customer, vendor and admin dashboards, Razorpay payments and role-based access.
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shibani987&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shibani987&layout=compact&theme=midnight-purple&hide_border=true" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Shibani987&theme=midnight-purple&hide_border=true" />
-
-</div>
-
----
-
-## 🐍 Contribution Journey
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Shibani987/Shibani987/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
-## 🏆 Achievements
-
-- 🥇 1st Place — Innovative Project Competition, JISTech2K25.
-- 📄 Contributor to an IEEE-published research paper.
-- 💡 Named inventor on two published patent applications.
-- 💻 Building and maintaining open-source projects.
-
----
-
-## 🌙 Beyond The Code
-
-<div align="center">
-
-☕ Coffee | 🎧 Music | 🎌 Anime | 🌸 Creativity | 💻 Coding
-
-**"A little progress every day adds up to big results."**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:db4b9b,50:6c3483,100:1a1033&height=120&section=footer"/>
-
-</div>
